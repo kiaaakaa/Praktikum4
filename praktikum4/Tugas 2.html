@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Counter</title>
+<style>
+body {
+  text-align:center;
+  font-family: Arial, sans-serif;
+  margin-top:90px;
+  background:#fafafa;
+}
+h1 {
+  font-size:80px;
+  margin:15px;
+}
+button {
+  font-size:18px;
+  padding:8px 18px;
+  border:none;
+  border-radius:6px;
+  margin:8px;
+  cursor:pointer;
+}
+button:hover {
+  opacity:0.8;
+}
+.minus {
+  background:#f28b82;
+  color:white;
+}
+.reset {
+  background:#ddd;
+}
+.plus {
+  background:#81c995;
+  color:white;
+}
+</style>
+</head>
+<body>
+<h1 id="angka">0</h1>
+<div>
+  <button class="minus">-</button>
+  <button class="reset">reset</button>
+  <button class="plus">+</button>
+</div>
+
+<script>
+let count = 0;
+const num = document.getElementById("angka");
+const minBtn = document.querySelector(".minus");
+const resBtn = document.querySelector(".reset");
+const plusBtn = document.querySelector(".plus");
+
+minBtn.addEventListener("click", function(){
+  count--;
+  num.textContent = count;
+});
+
+resBtn.addEventListener("click", function(){
+  count = 0;
+  num.textContent = count;
+});
+
+plusBtn.addEventListener("click", function(){
+  count++;
+  num.textContent = count;
+});
+</script>
+</body>
+</html>
